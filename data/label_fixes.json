@@ -1,0 +1,4 @@
+{
+  "_note": "Corrections to CORD-v2 labels, applied before scoring. Only unambiguous ones: the receipt text must print the value. Ambiguous cases stay as labelled and are discussed in LIMITATIONS.md.",
+  "cord-test-037": {"total": {"from": null, "to": "20.000", "why": "The receipt prints 'TOTAL 20.000'; CORD has no total_price for it."}}
+}
