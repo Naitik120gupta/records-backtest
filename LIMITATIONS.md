@@ -23,7 +23,7 @@ On degraded OCR, most model failures were amounts copied faithfully with a lette
 
 ## 3. Local vocabulary
 
-gpt-oss-20b missed the tax on 4 of the first 50 clean receipts. On 3 of them, the tax line reads `PB1`, the Indonesian restaurant tax, and the model did not treat it as tax; qwen did. An Indian client's records would have the same problem with `CGST`, `SGST`, `IGST`, `cess` and round-off lines. A deployment needs the client's own field vocabulary in the prompt and in the test set.
+gpt-oss-20b missed the tax on 4 of the first 50 clean receipts, and on all 4 the tax line reads `PB1` (the Indonesian restaurant tax), for example `PB1 (10%) 2,864`. The model did not treat it as tax; qwen did. An Indian client's records would have the same problem with `CGST`, `SGST`, `IGST`, `cess` and round-off lines. A deployment needs the client's own field vocabulary in the prompt and in the test set.
 
 ## 4. Merged tokens
 
